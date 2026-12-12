@@ -146,5 +146,18 @@
    "description": "Dm"
   },
   "createdAt": 1797076135447
+ },
+ {
+  "id": "af15ec30-fbe2-49d8-8a09-8420d7762c52",
+  "category": "diapers",
+  "subtype": "5",
+  "unitPrice": 0.14375,
+  "inputs": {
+   "totalPrice": 10.35,
+   "amount": 72,
+   "size": "5",
+   "description": "Dm"
+  },
+  "createdAt": 1797076148142
  }
 ]
