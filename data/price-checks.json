@@ -159,5 +159,18 @@
    "description": "Dm"
   },
   "createdAt": 1797076148142
+ },
+ {
+  "id": "bcbb4e21-ac57-4349-926e-0994a1e619f5",
+  "category": "diapers",
+  "subtype": "6",
+  "unitPrice": 0.17839285714285716,
+  "inputs": {
+   "totalPrice": 9.99,
+   "amount": 56,
+   "size": "6",
+   "description": "Boni"
+  },
+  "createdAt": 1797076189102
  }
 ]
