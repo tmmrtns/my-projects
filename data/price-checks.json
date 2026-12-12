@@ -172,5 +172,18 @@
    "description": "Boni"
   },
   "createdAt": 1797076189102
+ },
+ {
+  "id": "515cb2d5-21d0-4fe1-8642-d07c9e9adc00",
+  "category": "diapers",
+  "subtype": "5",
+  "unitPrice": 0.13734375,
+  "inputs": {
+   "totalPrice": 8.79,
+   "amount": 64,
+   "size": "5",
+   "description": "Boni"
+  },
+  "createdAt": 1797076207541
  }
 ]
