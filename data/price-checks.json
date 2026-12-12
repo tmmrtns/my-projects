@@ -86,5 +86,19 @@
    "description": "Nettorama L'Or"
   },
   "createdAt": 1795272250421
+ },
+ {
+  "id": "fb483929-81db-4fd3-b607-deb0705d6987",
+  "category": "toiletpaper",
+  "subtype": null,
+  "unitPrice": 0.6287878787878789,
+  "inputs": {
+   "totalPrice": 4.15,
+   "rolls": 10,
+   "plies": 3,
+   "sheets": 220,
+   "description": "Dm"
+  },
+  "createdAt": 1797075745168
  }
 ]
