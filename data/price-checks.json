@@ -133,5 +133,18 @@
    "description": "Dm sensitive"
   },
   "createdAt": 1797076003414
+ },
+ {
+  "id": "d45f549c-e815-4eff-a616-34dc47a20293",
+  "category": "diapers",
+  "subtype": "6",
+  "unitPrice": 0.16171875,
+  "inputs": {
+   "totalPrice": 10.35,
+   "amount": 64,
+   "size": "6",
+   "description": "Dm"
+  },
+  "createdAt": 1797076135447
  }
 ]
