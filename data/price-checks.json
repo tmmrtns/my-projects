@@ -116,5 +116,22 @@
    "description": "Boni sensitive"
   },
   "createdAt": 1797075977042
+ },
+ {
+  "id": "b4edd87c-907e-472f-9c0e-421f34ec590d",
+  "category": "wetwipes",
+  "subtype": null,
+  "unitPrice": 0.9218750000000001,
+  "inputs": {
+   "totalPrice": 2.95,
+   "pieces": 320,
+   "_piecesMode": "packs",
+   "_piecesRaw": {
+    "packs": 4,
+    "perPack": 80
+   },
+   "description": "Dm sensitive"
+  },
+  "createdAt": 1797076003414
  }
 ]
