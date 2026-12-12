@@ -100,5 +100,21 @@
    "description": "Dm"
   },
   "createdAt": 1797075745168
+ },
+ {
+  "id": "b9221d23-7583-4ae8-a29b-1b2010b4e3fa",
+  "category": "wetwipes",
+  "subtype": null,
+  "unitPrice": 0.9375,
+  "inputs": {
+   "totalPrice": 0.75,
+   "pieces": 80,
+   "_piecesMode": "total",
+   "_piecesRaw": {
+    "totalPieces": 80
+   },
+   "description": "Boni sensitive"
+  },
+  "createdAt": 1797075977042
  }
 ]
