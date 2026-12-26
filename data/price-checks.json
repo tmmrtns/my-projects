@@ -185,5 +185,17 @@
    "description": "Boni"
   },
   "createdAt": 1797076207541
+ },
+ {
+  "id": "858bcca0-76da-4dc9-8963-f3be1a10e005",
+  "category": "coffeecups",
+  "subtype": null,
+  "unitPrice": 0.1399,
+  "inputs": {
+   "totalPrice": 13.99,
+   "amount": 100,
+   "description": "Aldi NL"
+  },
+  "createdAt": 1798278616116
  }
 ]
