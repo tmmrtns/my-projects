@@ -197,5 +197,17 @@
    "description": "Aldi NL"
   },
   "createdAt": 1798278616116
+ },
+ {
+  "id": "493c7acd-a83a-4e40-9506-5444a1a9df1c",
+  "category": "coffeecups",
+  "subtype": null,
+  "unitPrice": 0.1398,
+  "inputs": {
+   "totalPrice": 6.99,
+   "amount": 50,
+   "description": "Aldi NL"
+  },
+  "createdAt": 1798278633441
  }
 ]
